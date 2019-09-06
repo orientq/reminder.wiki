@@ -1,3 +1,1 @@
-
-***
-End of page
+What does custom footer do?
